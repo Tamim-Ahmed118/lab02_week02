@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1>Unit Outline</h1>
+    <h2>COS10026</h2>
+    <h2><b>Web Technology Project</b></h2>
+    
+    <img src="swin_logo.png">
+    <hr>
+
+    <h4><b>Aims</b></h4>
+
+    <p>
+      This project-based unit focuses on developing your skills to build web applications
+using web technologies. You'll work individually and in teams to tackle real-world
+web development challenges, building proficiency in selecting and applying suitable
+tools and techniques. The unit also covers essential aspects of security, ethics,
+accessibility, and professional communication within web development. Guidance
+from an academic facilitator will support you in mastering both technical skills and
+collaborative project management techniques to achieve these objectives.
+    </p>
+
+    <h3><b>Unit Learning Outcomes</b></h3>
+
+    <p>Students who successfully complete this unit can:</p>
+    <ol>
+      <li><b>ULO1</b>Identify web technologies' core components and functions to establish a
+foundational understanding.</li>
+      <li><b>ULO2</b>Implement a project using project management strategies to organise, prioritise, and monitor tasks effectively in a web development context.</li>
+      <li><b>ULO3</b>Apply team frameworks, communicate and work effectively within teams using
+suitable verbal and technological methods.</li>
+      <li><b>ULO4</b>Utilise database query techniques to create, retrieve, update, and delete data
+according to specific project needs.</li>
+      <li><b>ULO5</b>Demonstrate the use of web development technologies to develop functional
+web applications, incorporating professional ethics, project management skills, and
+security practices.</li>
+      <li><b>ULO6</b>Explain fundamental security principles in web development and demonstrate
+their implementation in basic applications.</li>
+      <li><b>ULO7</b>Assess ethical considerations and security practices in web development,
+including accessibility and user privacy.</li>
+    </ol>
+
+    <h3><b>Content</b></h3>
+
+    <ul>
+      <li>Core Front-End and Back-End Development</li>
+      <li>Project-Based Learning and Version control</li>
+      <li>Project Planning and Project Management</li>
+      <li>Web Security, Ethics, and Accessibility</li>
+      <li>Database query Techniques</li>
+      <li>Professional communication and Presentation</li>
+      <li>Teamwork Framework</li>
+    </ul>
+
+    <h3>Assessments Overview</h3>
+    <table>
+      <thead>
+      <tr>
+        <th>Tasks and Details</th>
+        <th>Individual or Group</th>
+        <th>Weighting</th>
+        <th>Assessment Due Date</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+
+        <td>1. Lab Exercises (Laboratory Practicals)</td>
+        <td>Individual</td>
+        <td>15%</td>
+        <td>Weekly (Weeks 1 to 5, and 8 to 10)</td>
+      </tr>
+      <tr>
+
+        <td>2. Applied Web Project Part 1 of 2</td>
+        <td>Individual or Group</td>
+        <td>40%</td>
+        <td>Monday of Week 7</td>
+      </tr>
+      <tr>
+
+        <td>3. Applied Web Project Part 2 of 2</td>
+        <td>Individual or Group</td>
+        <td>45%</td>
+        <td>Monday of Week 12</td>
+      </tr>
+    </tbody>
+  </table>
+
+   <footer><a href="mailto:105954898@student.swin.edu.au">Send an Email</a></footer>
+   
+  </body>
+</html>
+
